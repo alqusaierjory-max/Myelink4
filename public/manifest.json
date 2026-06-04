@@ -1,0 +1,16 @@
+{
+  "name": "Myelink",
+  "short_name": "Myelink",
+  "theme_color": "#00B4C4",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
